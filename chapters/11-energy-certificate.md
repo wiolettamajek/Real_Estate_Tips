@@ -1,0 +1,83 @@
+# Rozdział 11. Świadectwo charakterystyki energetycznej
+
+> „Efektywność energetyczna to rachunki, które zapłacisz co miesiąca przez najbliższe lata. Warto wiedzieć, co podpisujesz.”
+
+Świadectwo charakterystyki energetycznej to dokument, który przez lata bywał traktowany jak zbędna formalność. Dziś ma coraz większe znaczenie — zarówno praktyczne (mówi o kosztach ogrzewania), jak i formalne (jego przekazanie przy transakcji jest wymagane). W tym rozdziale wyjaśnimy, czym jest to świadectwo, jak je czytać, co realnie mówi o mieszkaniu i dlaczego dla kupującego jest cenniejsze, niż się wydaje.
+
+> **Zastrzeżenie:** przepisy dotyczące świadectw energetycznych zmieniają się w czasie. Ten rozdział wyjaśnia ideę i praktyczne znaczenie dokumentu; aktualny stan prawny i obowiązki stron potwierdź u notariusza lub certyfikatora.
+
+## Co musisz wiedzieć
+
+### Czym jest świadectwo charakterystyki energetycznej
+
+**Świadectwo charakterystyki energetycznej** (potocznie „certyfikat energetyczny”) to dokument opisujący, ile energii zużywa dane mieszkanie lub budynek — przede wszystkim na ogrzewanie, przygotowanie ciepłej wody, wentylację i (w budynkach) chłodzenie. Sporządza je uprawniona osoba (certyfikator) na podstawie danych o budynku, jego izolacji, oknach, systemie grzewczym itd.
+
+Świadectwo wyraża efektywność energetyczną za pomocą **wskaźników** (podawanych w kWh na metr kwadratowy na rok), a często także w formie czytelnej **skali/klasy** — od budynków bardzo energooszczędnych po energochłonne. Im lepsza klasa i niższe wskaźniki, tym niższe koszty ogrzewania i mniejsze ryzyko problemów (np. wychłodzenia, wilgoci).
+
+### Dlaczego to Cię obchodzi jako kupującą
+
+Świadectwo to nie biurokracja — to **prognoza Twoich przyszłych rachunków** i wskazówka co do komfortu:
+
+- **Koszty eksploatacji.** Mieszkanie energochłonne oznacza wyższe rachunki za ogrzewanie każdego sezonu — to realny, powtarzalny koszt, który wpływa na Twój budżet (rozdział 3).
+- **Komfort cieplny.** Słaba izolacja to chłodne ściany, przeciągi, ryzyko wilgoci i pleśni.
+- **Potencjał i koszt ulepszeń.** Świadectwo często zawiera zalecenia poprawy efektywności — sygnał, co i jakim kosztem można usprawnić.
+- **Wartość i „przyszłoodporność”.** Efektywność energetyczna coraz mocniej wpływa na atrakcyjność i wartość nieruchomości.
+
+### Jak czytać świadectwo
+
+Nie musisz być ekspertem, by wyciągnąć z niego kluczowe wnioski:
+
+- **Zwróć uwagę na główne wskaźniki** zużycia energii — porównaj, czy mieszkanie jest bliżej „energooszczędnego”, czy „energochłonnego” końca skali.
+- **Sprawdź, czego dotyczy** — czy oceny odnoszą się do lokalu, czy do całego budynku, oraz jakie założenia przyjęto (rodzaj ogrzewania, izolacja).
+- **Przeczytaj zalecenia** — jeśli są, mówią, gdzie tkwią słabe punkty (np. okna, brak docieplenia) i co dałoby największą poprawę.
+- **Skonfrontuj z rzeczywistością** — poproś sprzedającego o **realne rachunki** za ogrzewanie i ciepłą wodę z ostatnich sezonów. Rachunki to najlepsza weryfikacja tego, co obiecuje świadectwo.
+
+### Świadectwo a rodzaj ogrzewania i budynek
+
+Efektywność energetyczna zależy m.in. od: rodzaju ogrzewania (miejskie, gazowe, elektryczne), stanu izolacji budynku (czy jest docieplony), jakości okien i wentylacji oraz położenia mieszkania (np. mieszkanie „w środku” budynku, otoczone innymi lokalami, traci mniej ciepła niż narożne czy pod nieocieplonym dachem). To wszystko warto łączyć z oceną budynku (rozdział 12) i realnymi rachunkami.
+
+## Najczęstsze błędy
+
+- **Traktowanie świadectwa jako zbędnej formalności** i nieczytanie go w ogóle.
+- **Poleganie wyłącznie na świadectwie bez sprawdzenia realnych rachunków** — i odwrotnie.
+- **Ignorowanie kosztów ogrzewania przy porównaniu ofert** — dwa mieszkania o tej samej cenie mogą się bardzo różnić kosztem utrzymania.
+- **Pomijanie zaleceń** ze świadectwa, które wskazują przyszłe koszty ulepszeń.
+- **Zakup mieszkania energochłonnego bez uwzględnienia tego w budżecie** długoterminowym.
+- **Nieustalenie, kto i kiedy dostarczy świadectwo** przy transakcji.
+
+## Czerwone flagi
+
+- **Sprzedający nie ma i nie zamierza dostarczyć świadectwa**, zbywając temat.
+- **Bardzo słaba efektywność energetyczna** przy jednoczesnym braku planów docieplenia budynku.
+- **Rozbieżność między świadectwem a realnymi rachunkami** — rachunki znacznie wyższe, niż sugeruje dokument.
+- **Brak zgody na pokazanie rachunków** za ogrzewanie i ciepłą wodę.
+- **Zalecenia świadectwa wskazują kosztowne, konieczne ulepszenia** (np. wymiana źródła ciepła, docieplenie), o których sprzedający nie wspomina.
+- **Mieszkanie narożne / pod dachem w nieocieplonym, starym budynku** bez informacji o planowanym dociepleniu.
+
+## Przykład z życia
+
+Renata, 45 lat, wybierała między dwoma podobnymi mieszkaniami w tej samej cenie i o zbliżonym metrażu. Pierwsze znajdowało się w starszym, nieocieplonym budynku; drugie — w budynku po termomodernizacji, z nowymi oknami. Na pierwszy rzut oka mieszkania wyglądały porównywalnie, a pierwsze miało nawet ładniejszą kuchnię.
+
+Renata poprosiła o świadectwa charakterystyki energetycznej oraz o rachunki za ogrzewanie z ostatnich sezonów. Okazało się, że pierwsze mieszkanie było wyraźnie bardziej energochłonne, a rachunki za ogrzewanie w sezonie zimowym były znacząco wyższe. Świadectwo zawierało też zalecenie docieplenia i wymiany okien — czego Renata jako pojedynczy właściciel nie mogłaby samodzielnie przeprowadzić na całym budynku.
+
+Policzyła, że przez lata różnica w rachunkach za ogrzewanie sięgnie znaczącej kwoty, a komfort cieplny w cieplejszym budynku będzie lepszy. Wybrała mieszkanie w budynku po termomodernizacji. Świadectwo i rachunki — dokumenty, które łatwo zbagatelizować — realnie wpłynęły na jedną z ważniejszych decyzji w całym procesie.
+
+## Wskazówki eksperta
+
+- **Zawsze proś o świadectwo charakterystyki energetycznej** i traktuj je jako element porównania ofert, nie formalność.
+- **Zestawiaj świadectwo z realnymi rachunkami** za ogrzewanie i ciepłą wodę z kilku sezonów — to najlepsza weryfikacja.
+- **Uwzględnij koszty energii w budżecie długoterminowym**, nie tylko w cenie zakupu.
+- **Czytaj zalecenia** — pokazują słabe punkty i przyszłe wydatki.
+- **Łącz ocenę energetyczną z oceną budynku** (rozdział 12): czy budynek jest docieplony, jaki ma system grzewczy, czy planowane są ulepszenia.
+- **Ustal, kto dostarczy świadectwo i kiedy** — dopnij to na etapie umowy przedwstępnej (rozdział 15).
+
+## Podsumowanie
+
+- Świadectwo charakterystyki energetycznej to **prognoza przyszłych rachunków** i wskaźnik komfortu cieplnego, a nie zbędna formalność.
+- Czytaj **główne wskaźniki, zakres i zalecenia**, i zawsze konfrontuj je z **realnymi rachunkami**.
+- Efektywność energetyczna wpływa na **koszty utrzymania, komfort i wartość** mieszkania.
+- Uwzględnij koszty energii w **budżecie długoterminowym** i porównuj oferty także pod tym kątem.
+- **Ustal, kto i kiedy dostarczy świadectwo** przy transakcji, i weryfikuj aktualne przepisy u notariusza.
+- W następnym rozdziale spojrzymy szerzej — na **ocenę stanu całego budynku**.
+
+> **Następny krok:** przejdź do [Rozdziału 12. Ocena stanu budynku](12-building-assessment.md).
