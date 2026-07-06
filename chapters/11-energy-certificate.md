@@ -25,16 +25,44 @@
 
 ### Jak czytać świadectwo
 
-Nie musisz być ekspertem, by wyciągnąć z niego kluczowe wnioski:
+Nie musisz znać fizyki budowli, by wyciągnąć z dokumentu to, co najważniejsze. Skup się na kilku rzeczach:
 
-- **Zwróć uwagę na główne wskaźniki** zużycia energii — porównaj, czy mieszkanie jest bliżej „energooszczędnego”, czy „energochłonnego” końca skali.
-- **Sprawdź, czego dotyczy** — czy oceny odnoszą się do lokalu, czy do całego budynku, oraz jakie założenia przyjęto (rodzaj ogrzewania, izolacja).
-- **Przeczytaj zalecenia** — jeśli są, mówią, gdzie tkwią słabe punkty (np. okna, brak docieplenia) i co dałoby największą poprawę.
-- **Skonfrontuj z rzeczywistością** — poproś sprzedającego o **realne rachunki** za ogrzewanie i ciepłą wodę z ostatnich sezonów. Rachunki to najlepsza weryfikacja tego, co obiecuje świadectwo.
+- **Znajdź wskaźnik EP** (energia pierwotna, kWh/(m²·rok)) i **EU** (energia użytkowa). To dwie kluczowe liczby. Dla orientacji: im niższe, tym lepiej. Bardzo zgrubnie — wartości EP **poniżej ~70** to budynek energooszczędny, **ok. 90–120** to typowy zmodernizowany blok, a **powyżej ~150** to budynek energochłonny (stara, nieocieplona substancja). Nowe świadectwa podają też **klasę energetyczną (A–G)** — czytelny skrót tej samej informacji.
+- **Sprawdź, czego dotyczy dokument** — konkretnego lokalu czy całego budynku — i jakie przyjęto założenia (rodzaj ogrzewania, izolacja).
+- **Przeczytaj zalecenia** — jeśli są, wskazują słabe punkty (okna, brak docieplenia, stare źródło ciepła) i co dałoby największą poprawę. Uwaga: część z nich (docieplenie, wymiana pionów) to decyzje **całej wspólnoty/spółdzielni**, nie Twoje.
+- **Zwróć uwagę na datę** — świadectwo jest ważne **10 lat** od sporządzenia (o ile nie zmieniono nic, co wpływa na charakterystykę). Stare świadectwo sprzed głębokiego remontu bywa nieaktualne.
+- **Skonfrontuj z rzeczywistością** — poproś sprzedającego o **realne rachunki** za ogrzewanie i ciepłą wodę z ostatnich sezonów. To najlepsza weryfikacja tego, co obiecuje dokument.
 
-### Świadectwo a rodzaj ogrzewania i budynek
+### Od wskaźnika do pieniędzy — jak oszacować koszt ogrzewania
 
-Efektywność energetyczna zależy m.in. od: rodzaju ogrzewania (miejskie, gazowe, elektryczne), stanu izolacji budynku (czy jest docieplony), jakości okien i wentylacji oraz położenia mieszkania (np. mieszkanie „w środku” budynku, otoczone innymi lokalami, traci mniej ciepła niż narożne czy pod nieocieplonym dachem). To wszystko warto łączyć z oceną budynku (rozdział 12) i realnymi rachunkami.
+Sam wskaźnik nic nie znaczy, dopóki nie przełożysz go na złotówki. Prosty, orientacyjny rachunek:
+
+$$ \text{roczny koszt ogrzewania} \approx \text{EU}_{\text{ogrzewanie}} \times \text{metraż} \times \text{cena za kWh} $$
+
+Gdzie: EU dla ogrzewania bierzesz ze świadectwa (kWh/(m²·rok)), metraż — powierzchnię mieszkania, a cenę za kWh — z aktualnej taryfy dostawcy ciepła lub z rachunków sprzedającego. To szacunek, nie faktura, ale pozwala **porównać dwa mieszkania na tej samej podstawie**.
+
+Prosty test porównawczy dwóch ofert:
+
+| Element | Mieszkanie A | Mieszkanie B |
+| --- | --- | --- |
+| Wskaźnik EP / klasa | | |
+| Rodzaj ogrzewania | | |
+| Realny rachunek za sezon (z dokumentów) | | |
+| Szacowany koszt roczny (wzór wyżej) | | |
+| Zalecane, kosztowne ulepszenia | | |
+
+Różnica rzędu kilkuset złotych rocznie przez 10–15 lat to już poważna kwota — wlicz ją do porównania ofert obok samej ceny zakupu.
+
+### Świadectwo a ogrzewanie w Warszawie
+
+W Warszawie o rachunkach decyduje przede wszystkim **sposób ogrzewania**, a ten jest tu dość charakterystyczny:
+
+- **Ogrzewanie miejskie (sieć ciepłownicza, m.in. Veolia)** — dominuje w blokach i wielu nowych inwestycjach. Zwykle wygodne i stabilne; koszt ciepła często rozliczany jest **w czynszu lub przez zaliczki i podzielniki**. Zapytaj wprost, **czy ogrzewanie jest w czynszu, czy płatne osobno** — to zmienia interpretację „niskiego czynszu”.
+- **Ogrzewanie gazowe (piec/junkers w mieszkaniu)** — częste w starszym budownictwie i kamienicach. Daje kontrolę, ale przenosi koszt i serwis na Ciebie; sprawdź wiek i stan pieca oraz przeglądy.
+- **Ogrzewanie elektryczne** — rzadsze, zwykle najdroższe w eksploatacji; traktuj wysoki koszt jako regułę, nie wyjątek.
+- **Kamienice** — bywa najgorzej: brak docieplenia, wysokie sufity (większa kubatura do ogrzania), stare okna. Świetny klimat, ale policz koszt ogrzewania, zanim się zachwycisz.
+
+Połącz to z oceną budynku (rozdział 12): czy blok jest po **termomodernizacji**, jakie ma okna i czy planowane są dalsze docieplenia. Mieszkanie **narożne lub pod nieocieplonym dachem** będzie chłodniejsze i droższe w ogrzaniu niż lokal „w środku” budynku.
 
 ## Najczęstsze błędy
 
@@ -61,6 +89,8 @@ Renata, 45 lat, wybierała między dwoma podobnymi mieszkaniami w tej samej ceni
 Renata poprosiła o świadectwa charakterystyki energetycznej oraz o rachunki za ogrzewanie z ostatnich sezonów. Okazało się, że pierwsze mieszkanie było wyraźnie bardziej energochłonne, a rachunki za ogrzewanie w sezonie zimowym były znacząco wyższe. Świadectwo zawierało też zalecenie docieplenia i wymiany okien — czego Renata jako pojedynczy właściciel nie mogłaby samodzielnie przeprowadzić na całym budynku.
 
 Policzyła, że przez lata różnica w rachunkach za ogrzewanie sięgnie znaczącej kwoty, a komfort cieplny w cieplejszym budynku będzie lepszy. Wybrała mieszkanie w budynku po termomodernizacji. Świadectwo i rachunki — dokumenty, które łatwo zbagatelizować — realnie wpłynęły na jedną z ważniejszych decyzji w całym procesie.
+
+> **Jak Renata to policzyła:** wzięła wskaźnik EU na ogrzewanie ze świadectwa, pomnożyła przez metraż i cenę za kWh z rachunków, a wynik porównała dla obu mieszkań w tabeli porównawczej z sekcji „Od wskaźnika do pieniędzy”. Nie potrzebowała eksperta — wystarczyły dwa świadectwa, rachunki i prosty mnożnik.
 
 ## Wskazówki eksperta
 

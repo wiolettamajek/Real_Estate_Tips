@@ -10,6 +10,26 @@ Dla wielu osób, zwłaszcza kupujących po raz pierwszy, negocjacja ceny to najb
 
 Na rynku wtórnym ceny ofertowe niemal zawsze zawierają pewien margines — sprzedający zakłada, że kupujący będzie negocjował. Rezygnacja z negocjacji to dobrowolne oddanie pieniędzy. Nawet na rynku pierwotnym (od dewelopera) bywa przestrzeń, choć innego rodzaju (np. bonusy, wykończenie, miejsce postojowe — rozdział 24). **Zasada:** zawsze warto spróbować, o ile robisz to z szacunkiem i na podstawie argumentów.
 
+### Zmierz temperaturę rynku, zanim ustalisz taktykę
+
+Warszawa to nie jeden rynek, lecz kilkanaście różnych. Przestrzeń do negocjacji zależy od tego, jak szybko schodzi dany typ mieszkania:
+
+- **Segmenty gorące (mały margines negocjacji):** dobrze skomunikowane 2-pokojowe mieszkania blisko metra, w rozsądnej cenie — czyli dokładnie to, czego szuka nasza bohaterka. Takie oferty potrafią znikać w kilka dni, a sprzedający nie musi ustępować. Tu liczą się **szybkość, gotowość z finansowaniem i wiarygodność kupującej**, a przestrzeń cenowa bywa wąska.
+- **Segmenty wolne (duży margines negocjacji):** mieszkania do generalnego remontu, nietypowe układy, parter przy ruchliwej ulicy, wysokie piętro bez windy, oferty wiszące na rynku wiele miesięcy. Tu masz realną siłę.
+
+Zanim wejdziesz w rozmowę, ustal, w którym segmencie jesteś. Ta sama oferta wymaga innej taktyki, gdy masz za plecami dziesięciu chętnych, a innej, gdy jesteś jedyną osobą, która zadzwoniła w tym miesiącu.
+
+### Jak ustalić realną cenę rynkową (baza Twoich argumentów)
+
+„Cena za metr powyżej porównywalnych ofert” to najsilniejszy argument — ale tylko wtedy, gdy masz go czym poprzeć. Jak zbudować tę wiedzę:
+
+1. **Zbierz ogłoszenia porównywalne** — ten sam rejon (a najlepiej to samo osiedle), zbliżony metraż, piętro, standard i typ budynku. Policz cenę za metr dla każdego.
+2. **Odróżnij cenę ofertową od transakcyjnej.** Ogłoszenia pokazują życzenia sprzedających; realne ceny transakcyjne bywają niższe. Jeśli masz dostęp do danych o cenach transakcyjnych (rejestry cen, raporty rynkowe), oprzyj się na nich.
+3. **Obserwuj, jak długo oferty wiszą i czy ceny są obniżane** — to najlepszy darmowy wskaźnik, czy w danym segmencie jest przestrzeń do negocjacji.
+4. **Zanotuj widełki** — „podobne mieszkania w tym rejonie: od X do Y zł/m²”. To Twoja twarda podstawa przy stole.
+
+Dzięki temu Twoja oferta przestaje być „prośbą o rabat”, a staje się **wnioskiem z danych**, który trudno zbyć.
+
 ### Fundament negocjacji: wiedza i alternatywa
 
 Twoja siła negocjacyjna opiera się na dwóch filarach:
@@ -71,6 +91,23 @@ Czasem sprzedający nie chce zejść z ceny „dla zasady”, ale chętnie doda 
 ### Panuj nad emocjami i tempem
 
 Negocjacja to gra cierpliwości. Nie okazuj desperacji ani zachwytu. Nie odpowiadaj na kontrofertę natychmiast — spokojnie rozważ. Ustępuj **powoli i małymi krokami**, najlepiej w zamian za coś. Milczenie jest potężnym narzędziem: po złożeniu oferty pozwól, by druga strona zareagowała. Zachowaj uprzejmość — negocjujesz z człowiekiem, a atmosfera szacunku sprzyja porozumieniu.
+
+### Lista kontrolna: przygotowanie do negocjacji
+
+Zanim złożysz pierwszą ofertę, odhacz każdy punkt:
+
+- [ ] Znam **widełki cen za metr** dla porównywalnych mieszkań w tym rejonie
+- [ ] Wiem, jak **długo oferta jest na rynku** i czy cena była obniżana
+- [ ] Określiłam **segment rynku** (gorący/wolny) i dostosowałam taktykę
+- [ ] Mam **spisaną listę argumentów** (remont, wady, koszty, porównania cenowe)
+- [ ] Oszacowałam **koszt remontu** (rozdział 18), by użyć go jako argumentu
+- [ ] Znam (na tyle, na ile się da) **motywację sprzedającego**
+- [ ] Mam **plan B** — inne realne oferty w zanadrzu
+- [ ] Wiem, kto płaci **prowizję pośrednika** i czyim jest agentem
+- [ ] Ustaliłam **cenę docelową** (do której dążę) i **cenę pierwszej oferty** (niższą, uzasadnioną)
+- [ ] Ustaliłam **cenę maksymalną / próg wyjścia** — i zapisałam ją
+
+**Twój próg wyjścia (walk-away).** Najważniejsza liczba w całej negocjacji to cena, powyżej której **odchodzisz** — nie „docelowa”, lecz absolutny sufit wynikający z Twojego bezpiecznego budżetu (rozdział 3). Zapisz ją **przed** rozmową, na kartce, i trzymaj się jej. Emocje przy stole zawsze pchają tę liczbę w górę — dlatego musi być ustalona na chłodno, zanim usiądziesz do negocjacji. Jeśli sprzedający przekracza Twój próg, a mieszkanie nie ma cech absolutnie wyjątkowych, **to jest moment, by skorzystać z planu B**.
 
 ## Najczęstsze błędy
 

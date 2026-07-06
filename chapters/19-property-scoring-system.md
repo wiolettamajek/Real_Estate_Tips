@@ -44,7 +44,22 @@ Każde kryterium oceniamy w skali **0–5**:
 
 Skala 0–5 jest wystarczająco precyzyjna, by różnicować oferty, a jednocześnie prosta w użyciu na oglądaniu.
 
-### System wag — serce metody
+### Kotwice ocen — żeby „4” znaczyło to samo za każdym razem (kontekst warszawski)
+
+Największy błąd w scoringu to **rozjeżdżające się oceny**: to samo mieszkanie dostaje inną liczbę w poniedziałek i w środę, bo „dobrze” znaczy co innego po kilku oglądaniach. Lekarstwem są **kotwice** — konkretne opisy tego, co oznacza dana liczba. Poniżej propozycja zakotwiczona w realiach warszawskich; dostosuj do siebie, ale ustal ją **raz** i trzymaj się jej:
+
+| Kryterium | 2 (słabo) | 3 (przeciętnie) | 5 (bardzo dobrze) |
+| --- | --- | --- | --- |
+| **Komunikacja** | tylko autobus co 20+ min, przesiadki | tramwaj lub częsty autobus, dojazd 30–45 min | metro/tramwaj ≤ 8 min pieszo, do centrum < 30 min |
+| **Lokalizacja** | mało usług, daleko do zieleni | podstawowe sklepy i apteka w zasięgu | pełna infrastruktura + park w 10 min pieszo |
+| **Jakość budynku** | stara substancja bez docieplenia, zaniedbane części wspólne | przeciętny blok, bez pilnych remontów | po termomodernizacji, zadbane, sprawna winda |
+| **Balkon** | wąska loggia / „francuski” | zwykły balkon, przeciętna ekspozycja | duży, ustronny, dobra strona świata |
+| **Komórka** | brak lub tylko „nieformalna” | jest, ale mała/wilgotna | sucha, przynależna w KW, wygodna |
+| **Parking** | tylko „możliwość parkowania” na ulicy | miejsce naziemne bez pewnego przypisania | miejsce w hali/przypisane, uregulowane prawnie |
+| **Stan prawny** | roszczenia/służebności do wyjaśnienia | drobne kwestie do uporządkowania | czysta KW, jasna podstawa nabycia |
+| **Koszty** | cena za m² powyżej rynku + wysoki czynsz | zgodne z rynkiem | poniżej rynku, niski czynsz, mały remont |
+
+Dla kryteriów 0–1 stosuj proste zasady: **0** = warunek konieczny niespełniony (np. brak balkonu), **1** = istnieje, ale w złym stanie. Każdą ocenę zapisuj z jednozdaniowym uzasadnieniem — „komunikacja 5, bo metro 6 min pieszo” — dzięki temu późniejsze porównanie jest uczciwe.
 
 Nie wszystkie kryteria są równie ważne — i tu wchodzi personalizacja. Każdemu kryterium przypisujesz **wagę** odzwierciedlającą Twoje priorytety. Wagi muszą sumować się do **100%** (albo do 100 punktów wagowych — to samo).
 
@@ -108,6 +123,17 @@ Po policzeniu wyników dla wszystkich mieszkań, które przeszły bramki, tworzy
 - **< 250** — słabe; zwykle odrzuć.
 
 Progi to drogowskaz, nie wyrocznia. Najważniejsze jest **porównanie względne** między konkretnymi ofertami, które realnie rozważasz.
+
+### Co robić, gdy wyniki są bardzo blisko
+
+Jeśli dwa mieszkania dzielą **mniej niż ~15 punktów** (na skali do 500), traktuj je jako remis — różnica mieści się w błędzie Twoich subiektywnych ocen. Wtedy rozstrzygaj według kolejności:
+
+1. **Które wypada lepiej w kryteriach o najwyższej wadze** (u naszej bohaterki: komunikacja i stan prawny)? To ważniejsze niż suma.
+2. **Które ma mniej „3” w must-have** — czyli mniej ledwo-akceptowalnych warunków koniecznych?
+3. **Które daje więcej pola do negocjacji** (rozdział 14) i niższy koszt remontu (rozdział 18)?
+4. **Które jest bardziej „przyszło-odporne”** — lepszy budynek, plany zagospodarowania okolicy (rozdział 25), potencjał odsprzedaży.
+
+Dopiero gdy i to nie rozstrzyga, wpuść do gry intuicję — ale świadomie, jako ostatni tie-break, a nie jako pierwszy głos.
 
 ### Diagram procesu
 

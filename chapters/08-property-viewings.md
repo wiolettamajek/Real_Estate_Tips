@@ -12,8 +12,17 @@ Nigdy nie idź na oglądanie „na czuja”. Przygotuj się:
 
 - **Zabierz [Listę kontrolną oglądania mieszkania](../checklists/apartment-viewing-checklist.md)** i [szablon notatek](../templates/viewing-notes-template.md) — wydrukowane lub w telefonie.
 - **Weź proste narzędzia:** miarkę lub dalmierz (aplikację), latarkę (w telefonie), poziomicę (aplikację), ładowarkę/próbnik do sprawdzenia gniazdek, ewentualnie prostą suszarkę do sprawdzenia wentylacji. Warto mieć też ze sobą kartkę i długopis.
-- **Zaplanuj porę.** Oglądaj w dzień, przy naturalnym świetle — łatwiej dostrzec wady, wilgoć i stan powierzchni. Jeśli to możliwe, obejrzyj mieszkanie dwa razy, o różnych porach.
+- **Zaplanuj porę.** Oglądaj w dzień, przy naturalnym świetle — łatwiej dostrzec wady, wilgoć i stan powierzchni. Ślady zawilgocenia najlepiej widać **po deszczu** oraz w sezonie grzewczym, gdy różnice temperatur ujawniają mostki termiczne. Jeśli to możliwe, obejrzyj mieszkanie dwa razy, o różnych porach.
 - **Nie idź sama, jeśli możesz tego uniknąć.** Druga osoba — najlepiej ktoś znający się na budownictwie — dostrzeże to, co Ty przeoczysz, i ostudzi emocje.
+- **Ustal fakty przez telefon, zanim pojedziesz.** Zapytaj o rodzaj ogrzewania, wysokość czynszu, piętro i windę, rok budowy, status komórki i miejsca postojowego oraz — wprost — czy oglądanie jest indywidualne, czy grupowe. To oszczędza dojazd przez pół Warszawy na mieszkanie, które odpada w pierwszej minucie.
+
+**Zaplanuj czas wizyty.** Rzetelne oglądanie kawalerki czy dwóch pokoi to **20–30 minut**, większego mieszkania — nawet 40. Jeśli pośrednik daje Ci „pięć minut, bo za chwilę następni”, potraktuj to jako sygnał ostrzegawczy i albo wywalcz więcej czasu, albo umów drugie, spokojne oglądanie. Trzymaj się stałej kolejności: najpierw obejdź całość „na wrażenie”, potem wróć i przejdź listę kontrolną pomieszczenie po pomieszczeniu, na końcu sprawdź komórkę, parking i części wspólne.
+
+**Oglądania grupowe — warszawska rzeczywistość.** Przy atrakcyjnych cenowo mieszkaniach pośrednicy często organizują **oglądania zbiorowe**: kilka lub kilkanaście osób w jednym oknie czasowym, czasem połączone z zachętą do składania ofert „kto da więcej”. To środowisko zaprojektowane, by wywołać presję i pośpiech. Jak się zachować:
+
+- **Nie licytuj na miejscu i nie deklaruj kwoty pod wpływem tłumu.** Widok innych zainteresowanych to najsilniejszy bodziec do pochopnej decyzji.
+- **I tak przejdź swoją listę kontrolną.** Jeśli tłok to uniemożliwia, poproś o **drugie, indywidualne oglądanie** przed złożeniem jakiejkolwiek oferty — poważny sprzedający się zgodzi.
+- **Traktuj „duże zainteresowanie” jako informację do zweryfikowania, nie jako komendę.** Część „konkurencji” bywa elementem budowania atmosfery.
 
 ### Co oceniać: mieszkanie od podłogi po sufit
 
@@ -40,7 +49,29 @@ Przejdź mieszkanie systematycznie, pomieszczenie po pomieszczeniu. Zwróć uwag
 
 **Łazienka i kuchnia** — to najdroższe w remoncie pomieszczenia; oceń ich stan szczególnie uważnie, bo to one najbardziej wpłyną na Twój budżet remontowy (rozdział 18).
 
-### Weryfikacja Twoich warunków koniecznych
+### Na co patrzeć zależnie od typu budynku (specyfika warszawska)
+
+Warszawska tkanka mieszkaniowa to trzy główne światy, a każdy wymaga innej czujności. Zanim ocenisz mieszkanie, ustal, z czym masz do czynienia:
+
+**Wielka płyta (bloki z lat 60.–80., np. Ursynów, Bemowo, Bródno, Gołąbki)**
+
+- Sprawdź **stan ocieplenia i łączeń płyt** — mostki termiczne objawiają się wilgocią i pleśnią w narożnikach ścian zewnętrznych.
+- Zapytaj, czy blok przeszedł **termomodernizację** (ocieplenie) i wymianę pionów (woda, kanalizacja) — to duże, kosztowne prace, które albo są za Tobą, albo przed wspólnotą/spółdzielnią.
+- Układy bywają sztywne, a ściany nośne trudne do wyburzenia — zweryfikuj, czy planowana przez Ciebie zmiana układu jest w ogóle możliwa.
+- Plus: przewidywalna konstrukcja, często dobra lokalizacja i komunikacja, niższa cena za metr.
+
+**Kamienica przedwojenna (śródmieście, Praga, część Woli i Mokotowa)**
+
+- Najważniejsze pytanie: **czy budynek był po wojnie remontowany kapitalnie** — stan stropów (często drewnianych), fundamentów, instalacji i dachu.
+- Uważaj na **wilgoć od strony podwórza i piwnic**, starą instalację elektryczną i gazową oraz brak izolacji akustycznej.
+- Sprawdź, czy kamienica **nie jest objęta roszczeniami reprywatyzacyjnymi** i czy grunt jest uregulowany (to weryfikujesz prawnie — rozdział 10). W Warszawie to realne ryzyko.
+- Plus: wysokie sufity, klimat, prestiżowe adresy — ale remont i utrzymanie potrafią być drogie.
+
+**Nowe budownictwo deweloperskie (Wola, Wilanów, Białołęka, Praga-Północ nad Wisłą)**
+
+- Niższe ryzyko techniczne, ale sprawdź **jakość wykończenia, wygłuszenie między mieszkaniami** i realne koszty utrzymania (często wysoki czynsz przy rozbudowanych częściach wspólnych, ochronie, garażu).
+- Zapytaj o **fundusz remontowy i wiek instalacji** — nawet nowy budynek bywa już kilkuletni.
+- Zweryfikuj, czy „osiedle w budowie” nie oznacza kilku lat placu budowy za oknem.
 
 Dla naszej bohaterki kluczowe są cztery elementy — **sprawdź je fizycznie, nie na słowo**:
 
@@ -56,6 +87,25 @@ Oglądając mieszkanie, oceń też **część wspólną i budynek**: stan klatki
 ### Panuj nad emocjami i tempem
 
 Sprzedający i pośrednicy potrafią budować atmosferę pośpiechu i zachwytu. **Zwolnij.** Rób notatki, zadawaj pytania, zaglądaj w każdy kąt. Nie deklaruj zachwytu ani decyzji na miejscu — to osłabia Twoją pozycję negocjacyjną (rozdział 14). Jeśli czujesz, że emocje biorą górę, to najlepszy moment, by wrócić do listy kontrolnej.
+
+### Ramka decyzyjna: co dalej po oglądaniu
+
+Tuż po wyjściu (najlepiej w samochodzie lub kawiarni obok, zanim wrażenia się zatrą) odpowiedz na cztery pytania:
+
+1. **Czy spełnione są wszystkie warunki konieczne?** (balkon, komórka/piwnica, miejsce postojowe, dojazd) — jeśli którykolwiek nie, mieszkanie zwykle odpada, niezależnie od uroku wnętrza.
+2. **Czy pojawiły się czerwone flagi?** (wilgoć, maskowanie, brak wentylacji, poważne pęknięcia) — policz je i zapisz.
+3. **Czy znam skalę i koszt remontu?** — choćby zgrubnie (rozdział 18).
+4. **Co muszę jeszcze zweryfikować?** — stan prawny (rozdział 10), dokumenty, pytania do sprzedającego (rozdział 9).
+
+Na tej podstawie przypisz mieszkaniu jedną z trzech ścieżek:
+
+| Werdykt | Kiedy | Następny krok |
+| --- | --- | --- |
+| **Idę dalej** | Warunki konieczne spełnione, brak poważnych czerwonych flag | Umów drugie oglądanie i zacznij weryfikację prawną |
+| **Do wyjaśnienia** | Potencjał dobry, ale są znaki zapytania | Spisz konkretne pytania i warunki, wróć po odpowiedziach |
+| **Odrzucam** | Niespełniony warunek konieczny lub poważne ryzyko | Zapisz powód w notatkach i wróć do poszukiwań |
+
+Zapisz werdykt i uzasadnienie w [szablonie notatek z oglądania](../templates/viewing-notes-template.md) — po pięciu mieszkaniach nie zapamiętasz, które miało wilgoć w sypialni, a które słabą wentylację w łazience.
 
 ## Najczęstsze błędy
 

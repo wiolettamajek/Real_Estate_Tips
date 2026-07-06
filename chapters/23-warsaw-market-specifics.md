@@ -10,20 +10,37 @@ Warszawa jest największym i jednym z najbardziej zróżnicowanych rynków nieru
 
 ### Warszawa to mozaika mikrorynków
 
-Największy błąd to myślenie o „rynku warszawskim” jako o całości. W praktyce każda dzielnica, a nawet każde osiedle, ma własną charakterystykę: poziom cen, typ zabudowy (wielka płyta, kamienice, nowe apartamentowce), dostępność komunikacji, prestiż, tempo nowych inwestycji. Dwie lokalizacje oddalone o kilka kilometrów mogą różnić się ceną za metr, klimatem i jakością życia bardziej niż miasta w różnych regionach kraju. **Wniosek:** naucz się rynku *swojej* interesującej okolicy, a nie „Warszawy w ogóle”.
+Największy błąd to myślenie o „rynku warszawskim” jako o całości. W praktyce każda dzielnica, a nawet każde osiedle, ma własną charakterystykę: poziom cen, typ zabudowy, dostępność komunikacji, prestiż, tempo nowych inwestycji. Dwie lokalizacje oddalone o kilka kilometrów mogą różnić się bardziej niż miasta w różnych regionach kraju.
+
+**Zacznij od najprostszego podziału: lewy i prawy brzeg Wisły.** Lewy brzeg (Śródmieście, Mokotów, Wola, Żoliborz, Ochota) to historyczne centrum, większa gęstość usług i biur oraz zwykle wyższe ceny. Prawy brzeg (Praga-Północ, Praga-Południe, Grochów, Targówek) przez lata był tańszy i postrzegany gorzej, ale intensywnie się zmienia — zwłaszcza po doprowadzeniu metra (M2) — i często oferuje lepszy stosunek ceny do dojazdu. Ta różnica postrzegania wciąż się zaciera i bywa źródłem okazji dla kupującej, która patrzy na fakty, nie na stereotypy.
+
+Kilka przykładowych charakterów dzielnic (uogólnienie — zawsze schodź do poziomu konkretnego osiedla):
+
+- **Śródmieście** — centrum, najlepsza komunikacja, stara i nowa zabudowa, złożony stan prawny części kamienic, wysokie ceny.
+- **Mokotów** — duży i bardzo zróżnicowany: od prestiżowego Starego Mokotowa po bloki i nowe osiedla; dobra komunikacja.
+- **Wola** — dawniej przemysłowa, dziś symbol boomu deweloperskiego i wieżowców; dużo nowego budownictwa, ale też place budowy i wysokie czynsze.
+- **Żoliborz** — kameralny, ceniony, z dobrą komunikacją; ograniczona podaż.
+- **Ursynów** — klasyka wielkiej płyty z linią M1 i dużą ilością zieleni; wygodny do życia.
+- **Praga-Północ / Praga-Południe** — klimat, rewitalizacja, M2; sprawdzaj konkretny kwartał i stan prawny.
+- **Białołęka** — dużo tańszego nowego budownictwa, ale słabsza komunikacja i korki na dojazdach; „tania cena” bywa okupiona czasem w drodze.
+- **Wilanów** — prestiżowe, nowe osiedla, lecz **bez metra** — klasyczny przykład, gdzie wysoki standard nie zastępuje dobrego dojazdu.
+
+**Wniosek:** naucz się rynku *swojej* interesującej okolicy, a nie „Warszawy w ogóle”.
 
 ### Komunikacja jako oś wartości
 
-W Warszawie dostęp do komunikacji — zwłaszcza **metra** — jest jednym z najsilniejszych czynników wpływających na wartość i atrakcyjność mieszkania. Bliskość stacji metra podnosi cenę i płynność sprzedaży, ale też realnie poprawia codzienne życie (rozdział 5). Rozbudowa sieci metra i tras tramwajowych zmienia mapę atrakcyjności: rejony, do których „dojedzie” metro czy nowa linia tramwajowa, zyskują. Dla naszej bohaterki, dla której dobry dojazd to priorytet, orientacja w sieci komunikacyjnej i planach jej rozwoju jest kluczowa.
+W Warszawie dostęp do komunikacji — zwłaszcza **metra** — jest jednym z najsilniejszych czynników wpływających na wartość i atrakcyjność mieszkania. Miasto ma dwie linie metra: **M1** (oś północ–południe: Młociny–Kabaty, przez Śródmieście i Ursynów) oraz **M2** (oś wschód–zachód, łącząca Wolę i Pragę przez centrum). Bliżej stacji — wyższa cena i płynność sprzedaży, ale też realnie lepsze codzienne życie (rozdział 5).
+
+Kluczowa jest **dynamika**: kolejne odcinki i stacje M2 oraz nowe trasy tramwajowe stopniowo zmieniają mapę atrakcyjności. Rejony, do których „dociera” metro lub nowa linia tramwajowa, zyskują — stąd część dzisiejszych okazji to miejsca tuż przed poprawą komunikacji. Tam, gdzie metra nie ma i nie będzie (jak Wilanów), o dojazd musi zadbać tramwaj, autobus lub kolej. Dla naszej bohaterki, dla której dobry dojazd to priorytet, orientacja w sieci i planach jej rozwoju jest kluczowa.
 
 ### Zróżnicowanie zabudowy
 
-Warszawa łączy bardzo różne typy budynków:
+Warszawa łączy bardzo różne typy budynków, często powiązane z konkretnymi rejonami:
 
-- **osiedla z wielkiej płyty** — często dobra lokalizacja, dużo zieleni, rozwinięta komunikacja; uwaga na stan docieplenia, instalacji, windy i akustykę (rozdział 12);
-- **kamienice i budynki przedwojenne/powojenne** — urok i lokalizacja, ale ryzyko przestarzałych instalacji, braku windy, wilgoci i niskiej efektywności energetycznej;
-- **nowe apartamentowce** — wyższy standard, garaże, windy; bywają wyższe czynsze, a jakość wykonania i zarządzania bywa różna (rozdział 24);
-- **osiedla deweloperskie z ostatnich dekad** — zróżnicowana jakość; sprawdzaj konkretny budynek i wspólnotę.
+- **osiedla z wielkiej płyty** (np. Ursynów, Bemowo, Bródno, Służew) — często dobra lokalizacja, dużo zieleni, rozwinięta komunikacja; uwaga na stan docieplenia, instalacji, windy i akustykę (rozdział 12);
+- **kamienice i budynki przedwojenne** (Śródmieście, Praga, część Woli i Mokotowa) — urok i lokalizacja, ale ryzyko przestarzałych instalacji, braku windy, wilgoci, niskiej efektywności energetycznej i **złożonego stanu prawnego / roszczeń** (rozdział 10);
+- **nowe apartamentowce** (Wola, Wilanów, nadwiślańska Praga) — wyższy standard, garaże, windy; bywają wyższe czynsze, a jakość wykonania i zarządzania bywa różna (rozdział 24);
+- **osiedla deweloperskie z ostatnich dekad** (m.in. Białołęka, Bemowo) — zróżnicowana jakość; sprawdzaj konkretny budynek i wspólnotę.
 
 Żaden typ nie jest z definicji lepszy — liczy się konkretny stan i dopasowanie do Twoich potrzeb.
 
@@ -43,6 +60,21 @@ Warszawski rynek bywa **szybki**, zwłaszcza w atrakcyjnych lokalizacjach i przy
 ### Rozwój miasta zmienia mapę wartości
 
 Warszawa intensywnie się rozwija: nowe linie i stacje komunikacji, rewitalizacje, nowe osiedla, zmiany w układzie miasta. To oznacza, że **atrakcyjność lokalizacji jest dynamiczna** — rejony dziś przeciętne mogą zyskać dzięki nowej komunikacji, a dziś „widokowe” mogą stracić po zabudowie sąsiedztwa. Dla kupującej do zamieszkania najważniejsze jest, by lokalizacja była dobra **dla Twojego życia dziś**, a ewentualny przyszły wzrost wartości traktować jako bonus, nie jako główny motyw (kupujesz dla siebie, nie jako inwestycję).
+
+### Ramka decyzyjna: jak rozpoznać dzielnicę (dla przyjezdnej)
+
+Jeśli nie znasz Warszawy od podszewki, przejdź ten szybki skan **zanim** zawęzisz poszukiwania do konkretnego rejonu:
+
+| Pytanie | Jak sprawdzić | Dlaczego ważne |
+| --- | --- | --- |
+| Który brzeg i jaka odległość od centrum? | mapa + realny dojazd do Twojego celu | określa dojazd, cenę i charakter |
+| Jaka jest komunikacja — metro, tramwaj, kolej? | plan komunikacji + test dojazdu w szczycie (rozdział 5) | to oś wartości i Twój priorytet |
+| Jaki dominuje typ zabudowy? | spacer + ogłoszenia w rejonie | wielka płyta, kamienice czy deweloperka — inne ryzyka |
+| Co się tu buduje / planuje? | plany zagospodarowania (rozdział 25) | zmienia dojazd, widok, hałas |
+| Jak wygląda okolica o różnych porach? | wizyty rano, wieczorem, w weekend | ujawnia hałas i „klimat” |
+| Jaki jest poziom czynszów i kosztów? | pytania do sprzedających, porównanie ofert (rozdział 3) | „tania cena” bywa okupiona wysokim czynszem lub dojazdem |
+
+Zasada dla przyjezdnej: **nie ufaj etykietom** („Praga jest gorsza”, „Wilanów jest najlepszy”). Każda dzielnica ma osiedla lepsze i gorsze — liczą się fakty: dojazd, budynek, stan prawny i koszty dla *Twojego* konkretnego adresu.
 
 ## Najczęstsze błędy
 

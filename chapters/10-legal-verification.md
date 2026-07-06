@@ -19,7 +19,17 @@ Księga wieczysta składa się z czterech działów. W uproszczeniu:
 - **Dział III** — prawa, roszczenia i ograniczenia (np. służebności, w tym **służebność mieszkania / dożywocie**, roszczenia, ostrzeżenia).
 - **Dział IV** — hipoteki (obciążenia kredytowe i inne zabezpieczenia na nieruchomości).
 
-### Co konkretnie sprawdzić w księdze wieczystej
+### Jak samodzielnie sprawdzić księgę wieczystą (krok po kroku)
+
+Deklaracja „sprawdź sama” nic nie znaczy, jeśli nie wiesz, jak to zrobić. Oto konkretna ścieżka:
+
+1. **Zdobądź numer KW** od sprzedającego lub pośrednika (format: czteroznakowy kod sądu / cyfry / cyfra kontrolna).
+2. **Wejdź na oficjalną, rządową przeglądarkę ksiąg wieczystych** (system EKW Ministerstwa Sprawiedliwości). Korzystaj wyłącznie z oficjalnego, bezpłatnego serwisu — unikaj stron pośredników pobierających opłaty za to samo.
+3. **Wybierz „przeglądanie księgi wieczystej”** i wpisz numer. Zobaczysz treść aktualną wszystkich czterech działów — bezpłatnie i od ręki.
+4. **Do transakcji** notariusz i bank będą potrzebować formalnego dokumentu. Rozróżnij: **odpis zwykły** (aktualny stan) i **odpis zupełny** (również wpisy wykreślone — pokazuje historię, np. spłacone hipoteki, dawne roszczenia). Przy niejasnej historii warto zajrzeć do odpisu zupełnego.
+5. **Zwróć uwagę na wzmianki** o wnioskach w toku („WZMIANKA”) — oznaczają, że coś jest w trakcie wpisywania i jeszcze nie widać pełnego obrazu. To sygnał, by dopytać, czego dotyczą.
+
+Całość zajmuje kilkanaście minut i jest za darmo. To najlepiej wydany kwadrans w całym procesie.
 
 - **Zgodność właściciela** (dział II) z osobą sprzedającą. Jeśli sprzedaje ktoś inny niż właściciel, musi mieć odpowiednie pełnomocnictwo.
 - **Czy są współwłaściciele** — wszystkie osoby ujawnione jako właściciele muszą wyrazić zgodę na sprzedaż.
@@ -54,9 +64,35 @@ Poproś sprzedającego o komplet dokumentów (pełna lista w [Liście kontrolnej
 - świadectwo charakterystyki energetycznej (rozdział 11);
 - w przypadku spółdzielczego własnościowego prawa do lokalu — odpowiednie zaświadczenie ze spółdzielni.
 
-### Rodzaj prawa do lokalu
+### Rodzaj prawa do lokalu i prawo do gruntu
 
-Zwróć uwagę, czy kupujesz **odrębną własność lokalu** (najczęstsza i najczystsza forma, z własną księgą wieczystą) czy **spółdzielcze własnościowe prawo do lokalu** (inne uwarunkowania, choć również zbywalne i „kredytowalne”). To wpływa na procedurę i dokumenty. W razie wątpliwości skonsultuj się z notariuszem.
+Zwróć uwagę, czy kupujesz **odrębną własność lokalu** (najczęstsza i najczystsza forma, z własną księgą wieczystą) czy **spółdzielcze własnościowe prawo do lokalu** (inne uwarunkowania, choć również zbywalne i „kredytowalne”). W Warszawie wciąż wiele mieszkań, zwłaszcza w zasobach dużych spółdzielni (Ursynów, Bemowo, Gołąbki, Służew), ma formę spółdzielczą; część nie ma jeszcze założonej księgi wieczystej. Wtedy weryfikacja opiera się dodatkowo na **zaświadczeniu ze spółdzielni**, a bank często wymaga założenia KW.
+
+Sprawdź też, na jakim prawie stoi budynek: **własność gruntu** czy **użytkowanie wieczyste**. Przy użytkowaniu wieczystym płaci się **opłatę roczną**, a prawo jest ustanowione na czas oznaczony — to realny, powtarzalny koszt i element, który powinien być ujawniony w dziale I KW. W Warszawie użytkowanie wieczyste gruntu jest częste, zwłaszcza w budynkach na gruntach miejskich. Zapytaj o wysokość opłaty rocznej i okres, na jaki prawo ustanowiono. W razie wątpliwości skonsultuj się z notariuszem.
+
+### Warszawskie ryzyko: reprywatyzacja i roszczenia dekretowe
+
+To temat, którego nie znajdziesz w ogólnopolskich poradnikach, a w Warszawie potrafi zniszczyć transakcję. Na mocy tzw. **dekretu Bieruta (1945)** grunty przedwojennej Warszawy przeszły na własność miasta/państwa. Przez dziesięciolecia dawni właściciele i ich spadkobiercy składali **roszczenia reprywatyzacyjne**, które do dziś bywają nierozstrzygnięte. Dotyczy to zwłaszcza:
+
+- **kamienic i gruntów w Śródmieściu, na Pradze, Woli i części Mokotowa**;
+- mieszkań w budynkach, których **status gruntu nie został ostatecznie uregulowany**.
+
+Czym to grozi kupującej? W skrajnych przypadkach zgłoszeniem roszczeń do nieruchomości, sporami o grunt, a nawet zakwestionowaniem podstawy własności. **Na co patrzeć:**
+
+- **ostrzeżenia i roszczenia w dziale III KW** — potraktuj każdy taki wpis bardzo poważnie;
+- **podstawa nabycia sięgająca reprywatyzacji** lub niejasny status prawny gruntu;
+- kamienica **z lokatorami z dawnych przydziałów** (kwaterunek) — może oznaczać osoby z prawem do lokalu.
+
+Jeśli kupujesz w tych rejonach lub w starym budynku, **zleć sprawdzenie stanu prawnego gruntu prawnikowi** przed wpłatą jakichkolwiek pieniędzy. Koszt konsultacji jest nieporównywalnie niski wobec ryzyka wieloletniego sporu.
+
+### Rynek pierwotny — inna ścieżka prawna
+
+Kupując od dewelopera, weryfikujesz co innego niż przy rynku wtórnym (szerzej w rozdziale 24). Zwróć uwagę na:
+
+- **umowę deweloperską** zawieraną w formie aktu notarialnego oraz **prospekt informacyjny** inwestycji;
+- **mieszkaniowy rachunek powierniczy** — mechanizm ochrony Twoich wpłat (sprawdź, czy i jaki go zastosowano);
+- fakt, że **odrębna księga wieczysta lokalu często powstaje dopiero po zakończeniu budowy** — na etapie zakupu dziewiczej inwestycji sprawdzasz KW gruntu i sytuację dewelopera;
+- **stan prawny gruntu** pod inwestycją i ewentualne obciążenia.
 
 ## Najczęstsze błędy
 
@@ -86,6 +122,23 @@ Krystyna, 50 lat, była zdecydowana kupić ładne, dobrze zlokalizowane mieszkan
 Dział II potwierdzał, że sprzedający jest właścicielem. Ale w dziale III znalazła wpis o **służebności osobistej mieszkania** na rzecz starszej osoby — matki sprzedającego, która miała prawo dożywotniego zamieszkiwania w lokalu. Sprzedający „zapomniał” o tym wspomnieć. Oznaczało to, że nawet po zakupie Krystyna nie mogłaby swobodnie dysponować mieszkaniem, a osoba uprawniona miałaby prawo w nim mieszkać.
 
 Krystyna skonsultowała się z prawnikiem, który potwierdził wagę problemu. Zrezygnowała z zakupu. Gdyby zaufała słowu sprzedającego i nie sprawdziła działu III księgi wieczystej, kupiłaby mieszkanie z dożywotnim lokatorem. Kilkanaście minut spędzonych nad księgą wieczystą uchroniło ją przed poważnym, wieloletnim problemem.
+
+## Ramka decyzyjna: co robić przy różnych wpisach w KW
+
+Sam wpis w księdze nie zawsze oznacza „odrzuć” — ważne, jak zareagujesz. Użyj tej tabeli jako triage'u po sprawdzeniu KW:
+
+| Znalezisko w KW / dokumentach | Poziom ryzyka | Co zrobić |
+| --- | --- | --- |
+| Hipoteka w dziale IV (kredyt sprzedającego) | Średnie — typowe | Ustal procedurę spłaty z ceny i wykreślenia; zapisz w umowie; niech pilnuje notariusz |
+| Służebność mieszkania / dożywocie (dział III) | Wysokie | Zwykle **odrzuć** albo żądaj wykreślenia przed transakcją; konsultacja prawnika |
+| Roszczenie / ostrzeżenie o niezgodności (dział III) | Wysokie | **Stop.** Prawnik przed jakimikolwiek pieniędzmi; ustal źródło wpisu |
+| Roszczenie reprywatyzacyjne / niejasny grunt (Warszawa) | Bardzo wysokie | **Stop.** Nie wpłacaj zadatku; pełna analiza prawna gruntu |
+| Wzmianka o wniosku w toku | Nieznane — do wyjaśnienia | Dopytaj, czego dotyczy; poczekaj na wpis lub zaświadczenie |
+| Sprzedający ≠ właściciel bez pełnomocnictwa | Wysokie | Nie składaj oferty, dopóki nie ma umocowania |
+| Nieujawniona komórka / rozbieżność powierzchni (dział I) | Średnie | Wyjaśnij i ureguluj przed umową; zapisz w akcie |
+| Użytkowanie wieczyste gruntu | Niskie–średnie | Sprawdź opłatę roczną i okres; wlicz w koszty |
+
+Zasada nadrzędna: **przy poziomie „wysokim” i „bardzo wysokim” nie wpłacaj żadnych pieniędzy przed konsultacją z prawnikiem.**
 
 ## Wskazówki eksperta
 
